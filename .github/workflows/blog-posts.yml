@@ -17,6 +17,8 @@ jobs:
         with:
           feed_list: "https://onurdemiray.com/feed.xml"
           max_post_count: 5
-          template: "- [$title]($url) <sub>$date</sub>$newline"
+          # leading $newline keeps the first item off the <!-- START --> line,
+          # otherwise github renders it as a bare link instead of a list item
+          template: "$newline- [$title]($url) <sub>$date</sub>"
           date_format: "UTC:mmm d, yyyy"
           commit_message: "chore: update latest blog posts"
