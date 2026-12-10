@@ -36,13 +36,24 @@ The common thread: I like taking systems that are invisible or "just trust me" a
 
 | Project | What it does |
 |---|---|
-| [**axios-waveshaper-ioc-scanner**](https://github.com/odemiray/axios-waveshaper-ioc-scanner) | One bash script that checks Linux, macOS and WSL boxes for the March 2026 axios npm supply chain attack (WAVESHAPER.V2 RAT). JSON output and CI-friendly exit codes, because `npm audit` won't catch a RAT that deletes itself. |
+| [**axios-waveshaper-ioc-scanner**](https://github.com/odemiray/axios-waveshaper-ioc-scanner) | One bash script that checks Linux, macOS and WSL boxes for the March 2026 axios npm supply chain attack (WAVESHAPER.V2 RAT). JSON output and CI-friendly exit codes, because `npm audit` won't catch a RAT that deletes itself. [The writeup.](https://onurdemiray.com/#/post/axios-supply-chain-attack) |
 | [**nmaple**](https://github.com/odemiray/nmaple) | Browser-based nmap command builder. Tick boxes, get a ready-to-paste scan command, stop googling flags. |
 | [**contentforge**](https://github.com/odemiray/contentforge) | Multi-provider content search API in .NET 10. Pulls JSON and XML feeds, normalizes and scores them, caches in Redis, serves search through a Vue front end. Clean Architecture, Postgres, one `docker compose up`. |
 | [**ubuntu-behringer-umc404-fix**](https://github.com/odemiray/ubuntu-behringer-umc404-fix) | One script that makes the Behringer UMC404 stop sending everything to the rear channels on Ubuntu. |
 | [**PiTurret**](https://github.com/odemiray/PiTurret-Server) | Raspberry Pi camera turret that finds faces and follows them, plus an [Android joystick app](https://github.com/odemiray/PiTurret-Client) for manual mode. Mildly creepy, fully intentional. |
 | [**face-extractor**](https://github.com/odemiray/face-extractor) | Turns photos and videos into face datasets: OpenCV finds the faces, crops them, leaves the originals alone. |
 | [**facial-mocap-blender**](https://github.com/odemiray/facial-mocap-blender) | Facial motion capture as a Blender add-on. dlib pulls 68 facial landmarks out of a video, then the add-on keyframes a face rig to follow them. Started life as my thesis. |
+
+---
+
+### ✍️ Latest writing
+
+<!-- BLOG-POST-LIST:START -->
+- [Axios supply chain attack: why, how, now what?](https://onurdemiray.com/#/post/axios-supply-chain-attack) <sub>Apr 9, 2026</sub>
+- [Middlewares in Express.js](https://onurdemiray.com/#/post/middlewares-in-express-js) <sub>Dec 29, 2022</sub>
+<!-- BLOG-POST-LIST:END -->
+
+<sub>More at [onurdemiray.com](https://onurdemiray.com/#/blog), updated daily from the site's [RSS feed](https://onurdemiray.com/feed.xml).</sub>
 
 ---
 
