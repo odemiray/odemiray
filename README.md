@@ -1,8 +1,8 @@
 <h1 align="left">hey, I'm Onur <code>:wq</code></h1>
 
-Backend engineer by day, security researcher by night, and whatever the opposite of "touch grass" is on weekends.
+Full stack engineer by day, security researcher by night, and whatever the opposite of "touch grass" is on weekends.
 
-I build backend systems in **.NET** and **Node.js** for a living and spend a growing share of my time on offensive and defensive security. Most of my day job lives in private repos, so what you see here is the after-hours stuff: tools I built because I wanted them to exist.
+I started out on the backend (**.NET** and **Node.js** are still home turf) and these days I build the whole thing, front to back, with AI agents as a real part of the toolchain instead of a party trick. I usually have several projects running in parallel and finish a respectable number of them. Most of my day job lives in private repos, so what you see here is the after-hours stuff: tools I built because I wanted them to exist.
 
 The common thread: I like taking systems that are invisible or "just trust me" and making them inspectable before I commit to them.
 
@@ -15,6 +15,7 @@ The common thread: I like taking systems that are invisible or "just trust me" a
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
@@ -25,7 +26,7 @@ The common thread: I like taking systems that are invisible or "just trust me" a
   <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" />
 </p>
 
-**Backend:** APIs, distributed services, the boring stuff that has to not fall over<br>
+**Full stack:** APIs and distributed services that have to not fall over, front ends on top, AI agents wired into the workflow<br>
 **Security:** IOC hunting, recon tooling, network scanning, OSINT<br>
 **Hardware / homelab:** SDR and RF tinkering, Raspberry Pi builds, Linux driver wrangling
 
