@@ -48,9 +48,9 @@ The common thread: I like taking systems that are invisible or "just trust me" a
 
 ### ✍️ Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [Axios supply chain attack: why, how, now what?](https://onurdemiray.com/#/post/axios-supply-chain-attack) <sub>Apr 9, 2026</sub>
-- [Middlewares in Express.js](https://onurdemiray.com/#/post/middlewares-in-express-js) <sub>Dec 29, 2022</sub>
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->
+- [Axios supply chain attack: why, how, now what?](https://onurdemiray.com/#/post/axios-supply-chain-attack) <sub>Apr 9, 2026</sub>
+- [Middlewares in Express.js](https://onurdemiray.com/#/post/middlewares-in-express-js) <sub>Dec 29, 2022</sub><!-- BLOG-POST-LIST:END -->
 
 <sub>More at [onurdemiray.com](https://onurdemiray.com/#/blog), updated daily from the site's [RSS feed](https://onurdemiray.com/feed.xml).</sub>
 
